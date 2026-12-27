@@ -1,8 +1,10 @@
-# Mirror
+<p align="center"><img src="docs/icon.png" alt="The Mirror icon" width="128"></p>
+
+<h1 align="center">Mirror</h1>
 
 **One click in the Mac's menu bar, and you see yourself.** A quick look before a video call.
 
-<p align="center"><img src="docs/mirror.png" alt="The Mirror window, with the Geek Partners logo in front of the camera" width="480"></p>
+<p align="center"><img src="docs/mirror.png" alt="The Mirror window, with a drawn person who fixes their hair in front of the camera" width="480"></p>
 
 - **Click the icon** to open the camera, mirrored. Click again, click elsewhere or press Esc to close it.
 - **Shape and size:** 4:3, 16:9 or 3:4, in Small, Medium or Big.
